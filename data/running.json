@@ -832,5 +832,38 @@
     "workout_starts": [
       "2026-12-08T21:53:08+00:00"
     ]
+  },
+  {
+    "date": "2026-12-19",
+    "distance_km": 2.51,
+    "duration_min": 36.7,
+    "pace_min_per_km": 14.63,
+    "elevation_gain_m": 0.0,
+    "runs": 1,
+    "workout_starts": [
+      "2026-12-18T22:07:18+00:00"
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "distance_km": 2.19,
+    "duration_min": 36.5,
+    "pace_min_per_km": 16.64,
+    "elevation_gain_m": 0.0,
+    "runs": 1,
+    "workout_starts": [
+      "2026-12-21T10:13:39+00:00"
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "distance_km": 2.47,
+    "duration_min": 37.4,
+    "pace_min_per_km": 15.18,
+    "elevation_gain_m": 0.0,
+    "runs": 1,
+    "workout_starts": [
+      "2026-12-22T22:05:00+00:00"
+    ]
   }
 ]
