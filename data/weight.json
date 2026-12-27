@@ -6533,5 +6533,10 @@
     "date": "2026-12-26",
     "weight_kg": 73.4,
     "body_fat_pct": 16.3
+  },
+  {
+    "date": "2026-12-27",
+    "weight_kg": 73.0,
+    "body_fat_pct": 16.4
   }
 ]
