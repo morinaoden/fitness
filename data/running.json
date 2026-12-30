@@ -898,5 +898,16 @@
     "workout_starts": [
       "2026-12-28T22:38:34+00:00"
     ]
+  },
+  {
+    "date": "2026-12-30",
+    "distance_km": 2.49,
+    "duration_min": 38.2,
+    "pace_min_per_km": 15.37,
+    "elevation_gain_m": 0.0,
+    "runs": 1,
+    "workout_starts": [
+      "2026-12-29T22:29:56+00:00"
+    ]
   }
 ]
